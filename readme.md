@@ -16,7 +16,14 @@ Command-line helper to count chair types overall and per room from the ASCII flo
 - Some considerations regarding floor plan corruptions can be seen [here](considerations.md). NOTE: not every case was addressed for this assignment. For further development, and especially edge-case handling, more room-data would be required.
 
 ## Setup (for development)
-Create a virtual environment and install the package with development dependencies:
+
+Clone the repository:
+
+```powershell
+git clone <repository-url>
+```
+
+In general it is not necessary to install any additional python dependencies, except for the testing. If you want to, create a virtual environment and install the package with development dependencies:
 
 **Windows (PowerShell):**
 ```powershell
