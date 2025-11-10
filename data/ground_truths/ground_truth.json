@@ -1,0 +1,3 @@
+{
+  "expected_output": "total:\nW: 14, P: 7, S: 3, C: 1\nbalcony:\nW: 0, P: 2, S: 0, C: 0\nbathroom:\nW: 0, P: 1, S: 0, C: 0\ncloset:\nW: 0, P: 3, S: 0, C: 0\nkitchen:\nW: 4, P: 0, S: 0, C: 0\nliving room:\nW: 7, P: 0, S: 2, C: 0\noffice:\nW: 2, P: 1, S: 0, C: 0\nsleeping room:\nW: 1, P: 0, S: 1, C: 0\ntoilet:\nW: 0, P: 0, S: 0, C: 1\n"
+}

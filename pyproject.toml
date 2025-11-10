@@ -1,0 +1,17 @@
+[project]
+name = "chair-finder"
+version = "0.1.0"
+description = "Counts chairs in rooms from data files."
+authors = [{name = "Gerald Hirsch", email = "gh.hirsch@gmail.com"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "black"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["chair_finder*"]
+exclude = ["data*", "tests*"]
